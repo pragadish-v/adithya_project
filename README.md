@@ -1,6 +1,6 @@
 ﻿## Live Website
 
-[Visit the deployed site](https://pragadish-v.github.io/adithya_project/) [page:1]
+[Visit the deployed site](https://pragadish-v.github.io/demo_site/) [page:1]
 
 ## Highlights
 
